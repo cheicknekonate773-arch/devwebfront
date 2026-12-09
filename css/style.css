@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #68636302;
+    background-color: hsla(210, 89%, 7%, 0.014);
+}
+
+h1, h2 {
+    color: #1B2B3A;
+}
+h1 {
+    font-size: 18px;
+}
+p {
+    font-size: 18px;
+    color: #242724e7;
+}
+.introduction {
+    font-size: 15px;
+    color: #232221ef;
+    background-color: hsla(0, 0%, 7%, 0.032);
+}
+header {
+    front-size: 20px;
+    color: #3ed530e8;
+    background-color: rgb(35, 14, 94);
+    border: px solid rgb(0, 0, 14);
+    border-radius: 10px;
+    padding: 20px;
+    margin:10px;
+    font-weight: bold;
+}
+h1,h5,h3 {
+color: rgb(32, 32, 32);
+}
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+    color: lab(69.85% -70.18 67.01 / 0.893);
+}
+nav a {
+    color: #3ed530e8;
+}
+h2,h1 {
+    text-align: center;
+    color: #3ed530e8;
+}
+#Mon premier {
+    text-align: center;
+    margin-top: 90px;
+}

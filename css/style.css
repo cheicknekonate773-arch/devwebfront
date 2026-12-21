@@ -1,4 +1,7 @@
-
+:root {
+    --couleur-principale: #21105d;
+    --couleur-fond: #ffffff;
+}
 /* GENERAL */
 * {
     margin: 0;

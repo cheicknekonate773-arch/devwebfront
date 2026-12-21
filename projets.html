@@ -1,8 +1,4 @@
-:root {
-    --couleur-principale: #2c3e50;
-    --couleur-secondaire: #3498db;
-    --couleur-fond: #f4f4f4;
-}
+
 
 <!DOCTYPE html>
 <html lang="fr">
@@ -18,11 +14,15 @@
 
     <header>
         <h1>Mes projets</h1>
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="projets.html">Projets</a>
-            <a href="contact.html">Contact</a>
-        </nav>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+        <div class="navbar-nav">
+            <a class="nav-link" href="index.html">Accueil</a>
+            <a class="nav-link" href="projets.html">Projets</a>
+            <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+    </div>
+</nav>
     </header>
 
     <main>
@@ -34,12 +34,12 @@
     <div class="row g-4">
 
 
-                <article class="col-md-4 carte">
+                <article class="col-md-4 carte card">
                     <h3>Mon portfolio</h3>
                     <p>Un site web personnel réalisé avec HTML et CSS pour présenter mon parcours et mes compétences.</p>
                 </article>
 
-                <article class="col-md-4 carte">
+                <article class="col-md-4 carte card">
                     <h3>Projet HTML</h3>
                     <p>Une page web créée pour apprendre les bases de la structure HTML.</p>
                 </article>
